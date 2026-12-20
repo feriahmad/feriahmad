@@ -89,7 +89,9 @@ function draw(profile) {
 
   // Current role pill
   y += 22;
-  const roles = (profile.experience || []).filter((e) => !e.end).map((e) => `${e.role} @ ${e.company.replace(/\s*\(.*\)$/, "")}`);
+  const roles = profile.current?.role && profile.current?.company
+    ? [`${profile.current.role} @ ${profile.current.company.replace(/\s*\(.*\)$/, "")}`]
+    : (profile.experience || []).filter((e) => !e.end).map((e) => `${e.role} @ ${e.company.replace(/\s*\(.*\)$/, "")}`);
   let px = P;
   for (const r of roles) {
     const p = pill(0, 0, r, { f: "semibold", size: 12, h: 30, upper: false, padX: 14, fill: "#162033", color: C.fg, stroke: "#26354D" });

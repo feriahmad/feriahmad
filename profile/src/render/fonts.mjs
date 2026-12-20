@@ -8,15 +8,15 @@ import subsetFont from "subset-font";
 const FONTS_DIR = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..", "assets", "fonts");
 
 const FILES = {
-  regular: "inter-400",
-  semibold: "inter-600",
-  display: "bricolage-800",
-  displaySemi: "bricolage-600",
+  regular: "plus-jakarta-sans-400",
+  semibold: "plus-jakarta-sans-600",
+  display: "plus-jakarta-sans-800",
+  displaySemi: "plus-jakarta-sans-700",
   mono: "jetbrains-mono-500",
 };
-export const FAMILY = { regular: "PInter", semibold: "PInterSemi", display: "PDisplay", displaySemi: "PDisplaySemi", mono: "PMono" };
-// letter-spacing in em, Apple-ish tightening on display sizes
-export const TRACK = { regular: -0.01, semibold: -0.015, display: -0.035, displaySemi: -0.02, mono: 0.08 };
+export const FAMILY = { regular: "PJakarta", semibold: "PJakartaSemi", display: "PDisplay", displaySemi: "PDisplaySemi", mono: "PMono" };
+// letter-spacing in em, tight tracking on Plus Jakarta Sans display sizes
+export const TRACK = { regular: -0.01, semibold: -0.015, display: -0.03, displaySemi: -0.02, mono: 0.08 };
 
 const loaded = {};
 export async function loadFonts() {
