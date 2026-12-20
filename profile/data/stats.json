@@ -7,11 +7,11 @@
     },
     {
       "year": 2022,
-      "count": 12
+      "count": 4
     },
     {
       "year": 2023,
-      "count": 6
+      "count": 1
     },
     {
       "year": 2024,
@@ -19,36 +19,19 @@
     },
     {
       "year": 2025,
-      "count": 161
+      "count": 137
     },
     {
       "year": 2026,
-      "count": 145
+      "count": 14
     }
   ],
   "oss": {
-    "opened": 8,
-    "merged": 7,
-    "repoCount": 2,
-    "top": [
-      {
-        "name": "jabardigitalservice/shortlink-service",
-        "url": "https://github.com/jabardigitalservice/shortlink-service",
-        "owner": "jabardigitalservice",
-        "prs": 4,
-        "merged": 4
-      },
-      {
-        "name": "jabardigitalservice/super-app-web",
-        "url": "https://github.com/jabardigitalservice/super-app-web",
-        "owner": "jabardigitalservice",
-        "prs": 4,
-        "merged": 3
-      }
-    ],
-    "orgs": [
-      "jabardigitalservice"
-    ]
+    "opened": 0,
+    "merged": 0,
+    "repoCount": 0,
+    "top": [],
+    "orgs": []
   },
   "wakatime": null,
   "latestRepo": {
@@ -61,17 +44,17 @@
   "followers": 2,
   "following": 4,
   "allTime": {
-    "contributions": 348,
-    "commits": 272,
-    "prs": 47,
+    "contributions": 180,
+    "commits": 148,
+    "prs": 16,
     "issues": 0,
     "reviews": 9,
     "restricted": 0
   },
   "recent": {
-    "contributions": 145,
-    "commits": 108,
-    "prs": 30,
+    "contributions": 14,
+    "commits": 13,
+    "prs": 0,
     "issues": 0,
     "reviews": 1,
     "restricted": 0,
@@ -688,7 +671,7 @@
       },
       {
         "date": "2026-04-22",
-        "contributionCount": 2,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
@@ -953,7 +936,7 @@
       },
       {
         "date": "2026-06-14",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 0
       },
       {
@@ -1763,12 +1746,12 @@
       },
       {
         "date": "2026-11-23",
-        "contributionCount": 45,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-11-24",
-        "contributionCount": 36,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
@@ -1853,7 +1836,7 @@
       },
       {
         "date": "2026-12-11",
-        "contributionCount": 7,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
@@ -1868,81 +1851,46 @@
       },
       {
         "date": "2026-12-14",
-        "contributionCount": 1,
+        "contributionCount": 0,
         "weekday": 1
       },
       {
         "date": "2026-12-15",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 2
       },
       {
         "date": "2026-12-16",
-        "contributionCount": 22,
+        "contributionCount": 0,
         "weekday": 3
       },
       {
         "date": "2026-12-17",
-        "contributionCount": 5,
+        "contributionCount": 0,
         "weekday": 4
       },
       {
         "date": "2026-12-18",
-        "contributionCount": 3,
+        "contributionCount": 0,
         "weekday": 5
       },
       {
         "date": "2026-12-19",
-        "contributionCount": 4,
+        "contributionCount": 0,
         "weekday": 6
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 1,
+        "contributionCount": 3,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 59,
+        "weight": 7,
         "edges": [
           {
-            "size": 235057,
-            "node": {
-              "name": "Swift"
-            }
-          },
-          {
-            "size": 4317,
-            "node": {
-              "name": "Objective-C"
-            }
-          },
-          {
-            "size": 1382,
-            "node": {
-              "name": "Shell"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 29,
-        "edges": [
-          {
-            "size": 167967,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 88708,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 6516,
+            "size": 112912,
             "node": {
               "name": "JavaScript"
             }
@@ -1977,103 +1925,13 @@
             }
           }
         ]
-      },
-      {
-        "weight": 4,
-        "edges": []
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 135899,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 802,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 91512,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 58562,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 4324009,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 47113,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 5261,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 3295,
-            "node": {
-              "name": "Python"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 7231,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 742,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 306,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
       }
     ]
   },
   "repos": {
-    "total": 31,
+    "total": 13,
     "public": 13,
-    "private": 18,
+    "private": 0,
     "stars": 0,
     "forks": 0,
     "publicLanguages": [
@@ -2118,7 +1976,14 @@
       },
       {
         "weight": 1,
-        "edges": []
+        "edges": [
+          {
+            "size": 112912,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
       },
       {
         "weight": 1,
