@@ -7,16 +7,26 @@
   "summary": "DevOps and Site Reliability Engineer with 5+ years of experience designing high-availability Kubernetes clusters, GitOps CI/CD pipelines, and cost-efficient multi-cloud infrastructure serving over 80K RPS with zero downtime.",
   "availability": "Open to collaboration",
   "current": {
-    "role": "Senior DevSecOps",
+    "role": "Senior DevSecOps Engineer",
     "company": "PT Sangkuriang",
-    "since": "2025-01"
+    "since": "2026-03"
   },
   "experience": [
+    {
+      "role": "Senior DevSecOps Engineer",
+      "company": "PT Sangkuriang",
+      "start": "2026-03",
+      "end": null,
+      "highlights": [
+        "K8s GitOps (ArgoCD/Helm), Vault, Ory SSO & CI gates",
+        "Trino/Flink/Iceberg data stack & CCTV AI GPU cluster"
+      ]
+    },
     {
       "role": "Senior Site Reliability Engineer",
       "company": "Jabar Digital Service",
       "start": "2023-01",
-      "end": null,
+      "end": "2026-02",
       "highlights": [
         "Cut cloud costs up to 80% & handled >80K RPS",
         "HA multi-cloud K8s, GitOps & led 4 DevOps engs"
@@ -133,11 +143,11 @@
     }
   ],
   "skills": {
-    "cloud": ["AWS", "Azure", "GCP", "Cloudflare", "Kubernetes", "Docker", "Rancher"],
+    "cloud": ["AWS", "Azure", "GCP", "Cloudflare", "Kubernetes", "Docker", "Rancher", "GPU/CUDA/TensorRT"],
     "iac": ["Terraform", "Ansible", "ArgoCD", "FluxCD", "Helm"],
-    "cicd": ["GitHub Actions", "GitLab CI", "Jenkins", "Harbor", "Trivy"],
-    "observability": ["Prometheus", "Grafana", "Loki", "Tempo", "Mimir", "ELK", "New Relic", "k6"],
-    "databases": ["PostgreSQL", "MongoDB", "Redis", "Vault", "Kong"]
+    "cicd": ["GitHub Actions", "GitLab CI", "Jenkins", "Harbor", "Kaniko", "Trivy", "Bearer", "Gitleaks", "SonarQube", "DefectDojo"],
+    "observability": ["Prometheus", "Grafana", "Loki", "Tempo", "Mimir", "ELK", "New Relic", "OpenCost", "k6"],
+    "databases": ["PostgreSQL/PgDog", "MongoDB", "Redis", "Vault", "Ory", "Trino", "Flink", "Iceberg", "Debezium", "Redpanda", "RabbitMQ"]
   },
   "skillicons": {
     "cloud": "aws,azure,gcp,kubernetes,docker,terraform,ansible,linux,ubuntu,nginx,cloudflare",
@@ -192,7 +202,7 @@
     ],
     "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
   },
-  "now": "Scaling HA multi-cloud Kubernetes, GitOps pipelines & cloud cost optimization.",
+  "now": "Operating K8s GitOps, DevSecOps pipelines, data platform & GPU AI workloads.",
   "wakatime": null,
   "linkedin": {
     "experience": "https://www.linkedin.com/in/feri-ahmad/details/experience/",
