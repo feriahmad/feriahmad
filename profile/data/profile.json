@@ -1,0 +1,206 @@
+{
+  "name": "Feri Ahmad Nurdin",
+  "handle": "feriahmad",
+  "headline": "Senior SRE & DevOps Engineer",
+  "tagline": "High-availability Kubernetes, GitOps pipelines, and cloud infrastructure automation.",
+  "location": "Jakarta, Indonesia",
+  "summary": "DevOps and Site Reliability Engineer with 5+ years of experience designing high-availability Kubernetes clusters, GitOps CI/CD pipelines, and cost-efficient multi-cloud infrastructure serving over 80K RPS with zero downtime.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Senior Site Reliability Engineer",
+    "company": "Jabar Digital Service",
+    "since": "2023-01"
+  },
+  "experience": [
+    {
+      "role": "Senior Site Reliability Engineer",
+      "company": "Jabar Digital Service",
+      "start": "2023-01",
+      "end": null,
+      "highlights": [
+        "Cut cloud costs up to 80% & handled >80K RPS",
+        "HA multi-cloud K8s, GitOps & led 4 DevOps engs"
+      ]
+    },
+    {
+      "role": "Site Reliability Engineer",
+      "company": "Jabar Digital Service",
+      "start": "2021-11",
+      "end": "2022-12",
+      "highlights": [
+        "VMware ESX-to-VDC migration & 40% GCP savings",
+        "Prometheus, Grafana, ELK & New Relic stack"
+      ]
+    },
+    {
+      "role": "DevOps Engineer",
+      "company": "PT Satu Visi Kreasi Indonesia (Savikindo)",
+      "start": "2020-09",
+      "end": "2021-11",
+      "highlights": [
+        "Multi-tenant SIMAK on K8s for 300 schools",
+        "Handled 10K RPS PPDB & automated invoices"
+      ]
+    },
+    {
+      "role": "Network Administrator & Technical Support",
+      "company": "PT eBdesk Teknologi",
+      "start": "2014-01",
+      "end": "2020-09",
+      "highlights": [
+        "Managed firewalls, VPNs, FortiDDoS, 10Gb switches & VMware ESXi",
+        "Maintained Linux/Windows servers, DNS, reverse proxies & Grafana"
+      ]
+    }
+  ],
+  "highlights": [
+    {
+      "title": "80% Cloud Cost Reduction & >80K RPS",
+      "detail": "Multi-cloud CDN optimization & zero-downtime peak traffic",
+      "tag": "Scale"
+    },
+    {
+      "title": "HA Multi-Cloud Kubernetes & GitOps",
+      "detail": "ArgoCD, Terraform, Ansible, Trivy & LGTM observability",
+      "tag": "Infra"
+    }
+  ],
+  "education": [],
+  "certifications": [
+    {
+      "name": "IT Infrastructure - Cloud Computing Expert",
+      "issuer": "BNSP",
+      "year": "2025"
+    },
+    {
+      "name": "Architecting on AWS",
+      "issuer": "AWS",
+      "year": "2024"
+    },
+    {
+      "name": "Cloud Technical Essentials AWS",
+      "issuer": "AWS",
+      "year": "2024"
+    },
+    {
+      "name": "Google Cloud Fundamental (DTS PROA)",
+      "issuer": "Kominfo",
+      "year": "2022"
+    }
+  ],
+  "projects": [
+    {
+      "name": "k8s-kubeadm-ansible",
+      "description": "Bootstrap multi-node Kubernetes clusters with kubeadm and Ansible.",
+      "stack": ["Ansible", "Kubernetes", "Docker"],
+      "repo": "feriahmad/k8s-kubeadm-ansible",
+      "url": null
+    },
+    {
+      "name": "argocd-terraform",
+      "description": "GitOps-driven ArgoCD deployment on Kubernetes using Terraform.",
+      "stack": ["Terraform", "ArgoCD", "Kubernetes"],
+      "repo": "feriahmad/argocd-terraform",
+      "url": null
+    },
+    {
+      "name": "terraform-gcp-vm",
+      "description": "Provision GCP VM instances with Terraform and Atlantis GitOps.",
+      "stack": ["Terraform", "GCP", "Atlantis"],
+      "repo": "feriahmad/terraform-gcp-vm-instance",
+      "url": null
+    },
+    {
+      "name": "mongodb-ansible",
+      "description": "Automated MongoDB install, backup, restore and security hardening.",
+      "stack": ["Ansible", "MongoDB", "Ubuntu"],
+      "repo": "feriahmad/mongodb-ansible",
+      "url": null
+    },
+    {
+      "name": "nginx-lb-ansible",
+      "description": "Automated NGINX load balancer provisioning with Ansible and Jinja.",
+      "stack": ["Ansible", "NGINX", "Jinja"],
+      "repo": "feriahmad/nginx-lb-ansible",
+      "url": null
+    },
+    {
+      "name": "ansible-postgresql",
+      "description": "Automated PostgreSQL provisioning and configuration with Ansible.",
+      "stack": ["Ansible", "PostgreSQL", "Shell"],
+      "repo": "feriahmad/ansible-postgresql",
+      "url": null
+    }
+  ],
+  "skills": {
+    "cloud": ["AWS", "Azure", "GCP", "Cloudflare", "Kubernetes", "Docker", "Rancher"],
+    "iac": ["Terraform", "Ansible", "ArgoCD", "FluxCD", "Helm"],
+    "cicd": ["GitHub Actions", "GitLab CI", "Jenkins", "Harbor", "Trivy"],
+    "observability": ["Prometheus", "Grafana", "Loki", "Tempo", "Mimir", "ELK", "New Relic", "k6"],
+    "databases": ["PostgreSQL", "MongoDB", "Redis", "Vault", "Kong"]
+  },
+  "skillicons": {
+    "cloud": "aws,azure,gcp,kubernetes,docker,terraform,ansible,linux,ubuntu,nginx,cloudflare",
+    "cicd": "githubactions,gitlab,jenkins,prometheus,grafana,elasticsearch,postgres,mongodb,redis,git,github",
+    "dev": "go,ts,js,py,bash,nodejs,nextjs,vscode,postman"
+  },
+  "socials": [
+    {
+      "label": "Website",
+      "url": "https://kangdeploy.web.id",
+      "icon": "website",
+      "handle": "kangdeploy.web.id"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/feri-ahmad/",
+      "icon": "linkedin",
+      "handle": "in/feri-ahmad"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/feriahmad",
+      "icon": "github",
+      "handle": "@feriahmad"
+    }
+  ],
+  "email": "feri.ahmaddd@gmail.com",
+  "website": "https://kangdeploy.web.id",
+  "blog": {
+    "url": "https://medium.com/jds-engineering",
+    "feed": null,
+    "sitemap": null
+  },
+  "blog_posts": [
+    {
+      "title": "Management User Access Control Kubernetes with Rancher & Keycloak",
+      "description": "Centralized RBAC and SSO across multi-cluster Kubernetes using Rancher and Keycloak as an Identity Provider.",
+      "url": "https://medium.com/jds-engineering/management-user-access-control-kubernetes-with-rancher-keycloak-b4e2ba5c35a0",
+      "date": "2024-06-01"
+    }
+  ],
+  "more_projects": [],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [
+      "feriahmad",
+      "test-domain-digiteam",
+      "jds-test-subdomain",
+      "testreposaya"
+    ],
+    "note": "Generator lists recently-pushed own non-fork PUBLIC repos not already featured. Private repos appear only if listed in projects[] (opt-in)."
+  },
+  "now": "Scaling HA multi-cloud Kubernetes, GitOps pipelines & cloud cost optimization.",
+  "wakatime": null,
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/feri-ahmad/details/experience/",
+    "certifications": "https://www.linkedin.com/in/feri-ahmad/details/certifications/"
+  },
+  "cv": null,
+  "oss": {
+    "exclude": [],
+    "note": "Public repos never shown on the open-source card."
+  }
+}
