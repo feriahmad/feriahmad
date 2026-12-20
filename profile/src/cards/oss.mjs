@@ -22,7 +22,7 @@ function draw(o) {
   // left: ring with the merge rate
   const rr = 74, rcx = P + rr + 6, rcy = h / 2 + 18;
   b += anim(
-    ring(rcx, rcy, rr, rate, { color: PAL.ink, track: "rgba(18,18,18,.15)", sw: 16, delay: 0.35 }) +
+    ring(rcx, rcy, rr, rate, { color: C.accent, track: "rgba(240,253,250,.18)", sw: 16, delay: 0.35 }) +
       text(rcx, rcy + 10, `${Math.round(rate * 100)}%`, { f: "display", size: 38, fill: C.fg, anchor: "middle" }) +
       label(rcx, rcy + 30, "merged", { fill: C.sub, size: 9.5, anchor: "middle" }),
     "pop"
@@ -38,28 +38,27 @@ function draw(o) {
   for (const org of o.orgs.slice(0, 4)) {
     const s = `@${org}`, pw = width(s, "semibold", 12) + 24;
     if (ox + pw > 560) break;
-    b += anim(sq(0, 0, pw, 28, { r: "pill", fill: PAL.ink }) + text(12, 18.5, s, { f: "semibold", size: 12, fill: C.bg }), "pop", ox, h - R.pad - 28 - 8);
+    b += anim(sq(0, 0, pw, 28, { r: "pill", fill: PAL.ink }) + text(12, 18.5, s, { f: "semibold", size: 12, fill: C.accent }), "pop", ox, h - R.pad - 28 - 8);
     ox += pw + 8;
   }
 
   // right: top repos list in an inset tile
   const lx = 590, lw = w - lx - R.pad, lh = h - R.pad * 2 - 20, ly = R.pad + 20;
-  let c = sq(0, 0, lw, lh, { fill: PAL.ink, opacity: 0.1 });
+  let c = sq(0, 0, lw, lh, { fill: PAL.ink, opacity: 0.25 });
   c += label(16, 26, "Top repos", { fill: C.sub, size: 9.5 });
   o.top.slice(0, 5).forEach((r, i) => {
     const yy = 52 + i * 38;
     c += text(16, yy + 4, truncate(r.name, "semibold", 13, lw - 90), { f: "semibold", size: 13, fill: C.fg });
     c += text(lw - 16, yy + 4, `${r.merged}/${r.prs}`, { f: "mono", size: 11, fill: C.sub, anchor: "end" });
-    c += sq(16, yy + 12, lw - 32, 4, { r: "pill", fill: PAL.ink, opacity: 0.12 });
-    c += `<g class="sweep" style="animation-delay:${(0.7 + i * 0.07).toFixed(2)}s">${sq(16, yy + 12, Math.max(4, ((lw - 32) * r.prs) / o.top[0].prs), 4, { r: "pill", fill: PAL.ink })}</g>`;
+    c += sq(16, yy + 12, lw - 32, 4, { r: "pill", fill: C.fg, opacity: 0.16 });
+    c += `<g class="sweep" style="animation-delay:${(0.7 + i * 0.07).toFixed(2)}s">${sq(16, yy + 12, Math.max(4, ((lw - 32) * r.prs) / o.top[0].prs), 4, { r: "pill", fill: C.accent })}</g>`;
   });
   b += anim(c, "rise", lx, ly);
 
   const decor =
-    deco(shapes.blob(lx - 40, h, 140, PAL.blue, 0.35), "fade", 0) +
-    deco(shapes.squiggle(mx, 26, 160, 6, PAL.ink, 6, 3, 0.2), "fade", 0.3) +
-    deco(shapes.wedge(w, h, 44, PAL.lime, 180, 270), "drift", 0.35) +
-    deco(shapes.sparkle(lx - 30, 56, 14, PAL.ink), "spin", 0.5) +
+    deco(shapes.blob(lx - 40, h, 140, "#14B8A6", 0.35), "fade", 0) +
+    deco(shapes.squiggle(mx, 26, 160, 6, C.fg, 6, 3, 0.15), "fade", 0.3) +
+    deco(shapes.sparkle(lx - 30, 56, 14, C.accent), "spin", 0.5) +
     shapes.grain(w, h, 0.06);
   return { w, h, body: b, decor, bg: C.bg, title: `Open source: ${fmt(o.merged)} of ${fmt(o.opened)} PRs merged across ${o.repoCount} public repos` };
 }

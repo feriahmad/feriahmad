@@ -31,8 +31,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card"><path d="M36 0H173A36 36 0 0 1 173 72H36A36 36 0 0 1 36 0Z"/></clipPath></defs>
 <g transform="translate(8 8)">
-<path d="M36 0H173A36 36 0 0 1 173 72H36A36 36 0 0 1 36 0Z" fill="#161616" stroke="#2A2A2A" stroke-width="1"/>
+<path d="M36 0H173A36 36 0 0 1 173 72H36A36 36 0 0 1 36 0Z" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
 <g clip-path="url(#card)"></g>
-<g class="pop" style="animation-delay:0.00s"><path d="M36 16H36A20 20 0 0 1 36 56H36A20 20 0 0 1 36 16Z" fill="#F4F1EA"/><path transform="translate(24 24) scale(1)" d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2.4V18h18V6.4l-9 6.3-9-6.3ZM4.6 6l7.4 5.2L19.4 6H4.6Z" fill="#161616"/></g><g class="rise" style="animation-delay:0.06s"><text x="68" y="34" font-family="PDisplay" font-size="16" letter-spacing="-0.56" fill="#F4F1EA">Email</text></g><g class="fade" style="animation-delay:0.12s"><text x="68" y="50" font-family="PMono" font-size="10" letter-spacing="0.80" fill="#77746E">feri.ahmaddd@gma…</text></g>
+<g class="pop" style="animation-delay:0.00s"><path d="M36 16H36A20 20 0 0 1 36 56H36A20 20 0 0 1 36 16Z" fill="#F1F5F9"/><path transform="translate(24 24) scale(1)" d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 2.4V18h18V6.4l-9 6.3-9-6.3ZM4.6 6l7.4 5.2L19.4 6H4.6Z" fill="#0F172A"/></g><g class="rise" style="animation-delay:0.06s"><text x="68" y="34" font-family="PDisplay" font-size="16" letter-spacing="-0.56" fill="#F1F5F9">Email</text></g><g class="fade" style="animation-delay:0.12s"><text x="68" y="50" font-family="PMono" font-size="10" letter-spacing="0.80" fill="#64748B">feri.ahmaddd@gma…</text></g>
 </g>
 </svg>

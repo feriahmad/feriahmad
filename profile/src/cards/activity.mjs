@@ -26,7 +26,7 @@ function draw(stats) {
 
   const ringR = 46, rcx = w - P - ringR - 4, rcy = P + 92;
   b += anim(
-    ring(rcx, rcy, ringR, act.activeDays / 365, { color: C.fg, track: "#A9C94E", sw: 10, delay: 0.45 }) +
+    ring(rcx, rcy, ringR, act.activeDays / 365, { color: C.fg, track: "rgba(11,17,23,0.18)", sw: 10, delay: 0.45 }) +
       text(rcx, rcy + 7, `${Math.round((act.activeDays / 365) * 100)}%`, { f: "display", size: 22, fill: C.fg, anchor: "middle" }) +
       label(rcx, rcy + ringR + 26, "days active", { fill: C.sub, size: 9.5, anchor: "middle" }),
     "pop"

@@ -33,21 +33,20 @@ function draw(yr, slot = "half") {
     d += `C${mx.toFixed(1)} ${y0.toFixed(1)} ${mx.toFixed(1)} ${y1.toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`;
   }
   const gid = id("ar");
-  b += `<linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${PAL.ink}" stop-opacity=".35"/><stop offset="1" stop-color="${PAL.ink}" stop-opacity="0"/></linearGradient>`;
+  b += `<linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${C.fg}" stop-opacity=".3"/><stop offset="1" stop-color="${C.fg}" stop-opacity="0"/></linearGradient>`;
   b += `<g class="fade" style="animation-delay:1.1s"><path d="${d}L${(cx0 + cw).toFixed(1)} ${top + ch}L${cx0} ${top + ch}Z" fill="url(#${gid})"/></g>`;
-  b += `<path d="${d}" fill="none" stroke="${PAL.ink}" stroke-width="3.5" stroke-linecap="round"${drawAttrs(0.45)}/>`;
-  b += `<line x1="${cx0}" y1="${top + ch}" x2="${cx0 + cw}" y2="${top + ch}" stroke="${PAL.ink}" stroke-opacity=".2"/>`;
+  b += `<path d="${d}" fill="none" stroke="${C.fg}" stroke-width="3.5" stroke-linecap="round"${drawAttrs(0.45)}/>`;
+  b += `<line x1="${cx0}" y1="${top + ch}" x2="${cx0 + cw}" y2="${top + ch}" stroke="${C.fg}" stroke-opacity=".22"/>`;
   pts.forEach(([x, y], i) => {
     const isBest = yr[i] === best;
-    b += `<g class="pop" style="animation-delay:${(0.5 + (i / (pts.length - 1)) * 0.9).toFixed(2)}s"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${isBest ? 7 : 4.5}" fill="${isBest ? PAL.blue : PAL.ink}" stroke="${C.bg}" stroke-width="2"/></g>`;
-    b += text(x, top + ch + 22, `’${String(yr[i].year).slice(2)}`, { f: "mono", size: 10.5, fill: isBest ? C.fg : C.sub, anchor: i === 0 ? "start" : i === pts.length - 1 ? "end" : "middle" });
+    b += `<g class="pop" style="animation-delay:${(0.5 + (i / (pts.length - 1)) * 0.9).toFixed(2)}s"><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${isBest ? 7 : 4.5}" fill="${isBest ? C.accent : C.fg}" stroke="${C.bg}" stroke-width="2"/></g>`;
+    b += text(x, top + ch + 22, `’${String(yr[i].year).slice(2)}`, { f: "mono", size: 10.5, fill: isBest ? C.accent : C.sub, anchor: i === 0 ? "start" : i === pts.length - 1 ? "end" : "middle" });
   });
 
   const decor =
-    deco(shapes.blob(w - 40, 60, 120, PAL.orange, 0.7), "fade", 0) +
-    deco(shapes.sparkle(w - 52, 58, 28, PAL.blue), "spin", 0.3, true) +
-    deco(shapes.sparkle(w - 92, 236, 12, PAL.ink), "spin", 0.45) +
-    deco(shapes.dots(w - 150, 30, 4, 3, 14, PAL.ink, 2, 0.25), "fade", 0.3) +
-    shapes.grain(w, h, 0.07);
+    deco(shapes.blob(w - 40, 60, 130, "#10B981", 0.35), "fade", 0) +
+    deco(shapes.sparkle(w - 52, 58, 24, C.accent), "spin", 0.3, true) +
+    deco(shapes.dots(w - 150, 30, 4, 3, 14, C.fg, 1.8, 0.2), "fade", 0.3) +
+    shapes.grain(w, h, 0.06);
   return { w, h, body: b, decor, bg: C.bg, title: `Contributions per year since ${yr[0].year}, best year ${best.year} with ${fmt(best.count)}` };
 }

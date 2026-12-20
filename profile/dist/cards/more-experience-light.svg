@@ -30,8 +30,8 @@
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <defs><clipPath id="card"><path d="M28 0H406A28 28 0 0 1 406 56H28A28 28 0 0 1 28 0Z"/></clipPath></defs>
 <g transform="translate(8 8)">
-<path d="M28 0H406A28 28 0 0 1 406 56H28A28 28 0 0 1 28 0Z" fill="#F5F4F0" stroke="#E6E3DC" stroke-width="1"/>
+<path d="M28 0H406A28 28 0 0 1 406 56H28A28 28 0 0 1 28 0Z" fill="#F4F7FB" stroke="#DCE4EE" stroke-width="1"/>
 <g clip-path="url(#card)"></g>
-<g class="rise" style="animation-delay:0.00s"><text x="110.16" y="34" font-family="PInterSemi" font-size="14" letter-spacing="-0.21" fill="#121212">Full experience on LinkedIn</text></g><g class="pop" style="animation-delay:0.06s"><path d="M311.84 16H311.84A12 12 0 0 1 311.84 40H311.84A12 12 0 0 1 311.84 16Z" fill="#4100F5"/><path d="M307.5154296875 32.32L316.1554296875 23.68M309.2434296875 23.68H316.1554296875V30.592" fill="none" stroke="#F5F4F0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g class="rise" style="animation-delay:0.00s"><text x="110.16" y="34" font-family="PInterSemi" font-size="14" letter-spacing="-0.21" fill="#0F172A">Full experience on LinkedIn</text></g><g class="pop" style="animation-delay:0.06s"><path d="M311.84 16H311.84A12 12 0 0 1 311.84 40H311.84A12 12 0 0 1 311.84 16Z" fill="#0284C7"/><path d="M307.5154296875 32.32L316.1554296875 23.68M309.2434296875 23.68H316.1554296875V30.592" fill="none" stroke="#F4F7FB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
 </g>
 </svg>

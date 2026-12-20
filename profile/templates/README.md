@@ -2,16 +2,16 @@
 
 <div align="center"><!-- tiles: hero --></div>
 
-<p align="center"><a href="https://github.com/{{handle}}"><img src="https://komarev.com/ghpvc/?username={{handle}}&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></a></p>
+<p align="center"><a href="https://github.com/{{handle}}"><img src="https://komarev.com/ghpvc/?username={{handle}}&label=PROFILE%20VIEWS&color=10B981&labelColor=0B1117&style=flat-square" alt="Profile views"></a></p>
 
-<div align="center"><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: now --><!-- tiles: career --><!-- tiles: more --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: h-shipped --><!-- tiles: shipped --><!-- tiles: h-writing --><!-- tiles: writing --><!-- tiles: stack --><!-- tiles: h-connect --><!-- tiles: socials --></div>
+<div align="center"><!-- tiles: sre --><!-- tiles: now --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: stack --><!-- tiles: career --><!-- tiles: more --><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: h-shipped --><!-- tiles: shipped --><!-- tiles: h-writing --><!-- tiles: writing --><!-- tiles: h-connect --><!-- tiles: socials --></div>
 
 <details>
-<summary><b>More GitHub stats</b></summary>
+<summary><b>More GitHub telemetry</b></summary>
 <br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://grag.rodriaum.com/graph?username={{handle}}&bg_color=0D1117&color=E6EDF3&line=CDF564&point=CDF564&area=true&hide_border=true">
-  <img src="https://grag.rodriaum.com/graph?username={{handle}}&bg_color=FFFFFF&color=18181B&line=4100F5&point=4100F5&area=true&hide_border=true" alt="Contribution activity, last 31 days" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://grag.rodriaum.com/graph?username={{handle}}&bg_color=0B1117&color=F1F5F9&line=34D399&point=34D399&area=true&hide_border=true">
+  <img src="https://grag.rodriaum.com/graph?username={{handle}}&bg_color=FFFFFF&color=0F172A&line=059669&point=059669&area=true&hide_border=true" alt="Contribution activity, last 31 days" width="100%">
 </picture>
 </details>
 

@@ -31,35 +31,34 @@ export function header(key, title, note, group, href) {
 }
 
 function projectTile(p, i, live, t) {
-  const w = W.third, h = 236, P = R.pad;
+  const w = W.half, h = 186, P = R.pad + 8;
   const color = CYCLE[i % CYCLE.length];
-  const darkInk = [PAL.lime, PAL.pink, PAL.orange, PAL.teal].includes(color);
-  // top colour band = the one accent of the tile; band is a concentric inner tile
-  let b = anim(sq(10, 10, w - 20, 92, { r: R.card - 10, fill: color }), "fade");
-  const bigInitial = p.name.replace(/[^A-Za-z0-9]/g, "")[0]?.toUpperCase() || "#";
-  const deco_ = [
-    shapes.circle(w - 40, 30, 46, PAL.paper, 0.22), shapes.rings(w - 30, 100, 30, darkInk ? PAL.ink : PAL.paper, 3, 12, 1.4, 0.3),
-    shapes.squiggle(w - 140, 82, 110, 6, darkInk ? PAL.ink : PAL.paper, 4, 3, 0.35), shapes.dots(w - 120, 28, 6, 3, 12, darkInk ? PAL.ink : PAL.paper, 1.8, 0.35),
-  ][i % 4];
-  b += `<g clip-path="url(#band${i})"><clipPath id="band${i}"><path d="${sq(10, 10, w - 20, 92, { r: R.card - 10 }).match(/d="([^"]+)"/)[1]}"/></clipPath>${deco(deco_, "pop", 0.2)}</g>`;
-  b += anim(text(28, 88, bigInitial, { f: "display", size: 64, fill: darkInk ? PAL.ink : PAL.paper }), "rise");
-  b += anim(arrow(w - 10 - 14 - 28, 24, { fill: darkInk ? PAL.ink : PAL.paper, color: darkInk ? color : PAL.ink }), "pop");
+  // Architectural left accent bar instead of giant top color block
+  let b = anim(sq(R.pad, R.pad, 5, h - R.pad * 2, { r: "pill", fill: color }), "grow");
+  const tx = R.pad + 18;
+  const repoSlug = p.repo ? `~/${p.repo.split("/")[1]}` : `~/${slug(p.name)}`;
+  b += anim(text(tx, P + 12, repoSlug, { f: "mono", size: 10.5, fill: color }), "fade");
+  b += anim(arrow(w - P - 26, P - 4, { fill: t.tile, color: t.text, s: 26 }), "pop");
 
-  b += anim(text(P + 2, 136, truncate(p.name, "display", 20, w - P * 2), { f: "display", size: 20, fill: t.text }), "rise");
-  wrap(p.description, "regular", 12.5, w - P * 2 - 4, 2).forEach((l, j) => (b += anim(text(P + 2, 160 + j * 18, l, { size: 12.5, fill: t.muted }), "rise")));
-  // meta row
-  let mx = P + 2, my = h - P - 2;
-  let meta = "";
+  b += anim(text(tx, P + 44, truncate(p.name, "display", 22, w - tx - P - 36), { f: "display", size: 22, fill: t.text }), "rise");
+  wrap(p.description, "regular", 13, w - tx - P, 2).forEach((l, j) => (b += anim(text(tx, P + 70 + j * 19, l, { size: 13, fill: t.muted }), "rise")));
+
+  // Bottom stack pills + live stars
+  let sx = tx, sy = h - P - 20;
+  const tags = (p.stack || []).slice(0, 3);
+  tags.forEach((tag) => {
+    const pw = width(tag, "mono", 10) + 18;
+    if (sx + pw > w - P - 60) return;
+    b += anim(sq(0, 0, pw, 22, { r: "pill", fill: t.tile, stroke: t.stroke }) + text(9, 14.5, tag, { f: "mono", size: 10, fill: t.muted }), "fade", sx, sy);
+    sx += pw + 6;
+  });
   if (live?.stars > 0) {
-    meta += star(mx, my - 10, t.muted);
-    meta += text(mx + 15, my, fmt(live.stars), { f: "mono", size: 10.5, fill: t.muted });
-    mx += 15 + width(fmt(live.stars), "mono", 10.5) + 12;
+    const st = fmt(live.stars);
+    const sw = width(st, "mono", 10.5);
+    b += anim(star(w - P - sw - 16, sy + 5, t.muted) + text(w - P, sy + 15, st, { f: "mono", size: 10.5, fill: t.muted, anchor: "end" }), "fade");
   }
-  const lang = live?.language || p.stack?.[0];
-  if (lang) { meta += text(mx, my, lang, { f: "mono", size: 10.5, fill: t.faint }); mx += width(lang, "mono", 10.5) + 12; }
-  if (p.url) meta += sq(w - P - 46, my - 13, 46, 18, { r: "pill", fill: GROUP.projects.shape }) + label(w - P - 23, my - 0.5, "Live", { fill: PAL.ink, size: 9, anchor: "middle" });
-  b += anim(meta, "fade");
-  return { w, h, body: b, bg: t.surface, stroke: t.stroke, title: `${p.name}: ${p.description}` };
+  const decor = deco(shapes.dots(w - 64, h - 42, 4, 2, 10, color, 1.4, 0.25), "fade", 0.35);
+  return { w, h, body: b, decor, bg: t.surface, stroke: t.stroke, title: `${p.name}: ${p.description}` };
 }
 
 function repoTile(r, i, t) {
@@ -116,11 +115,11 @@ export function tiles(ctx) {
   const { profile, stats } = ctx;
   const out = [];
 
-  const projects = profile.projects.slice(0, 9);
-  out.push(header("projects", "Featured projects", `${projects.length} picks · click a card to open it`, "projects"));
+  const projects = profile.projects.slice(0, 6);
+  out.push(header("projects", "Infrastructure & DevOps projects", `${projects.length} repos · click a card to open`, "projects"));
   projects.forEach((p, i) => {
     const live = p.repo ? stats.projects?.[p.repo] : null;
-    out.push({ key: `project-${slug(p.name)}`, slot: "third", group: "projects", href: p.url || `https://github.com/${p.repo}`, alt: `${p.name}: ${p.description}`, draw: (t) => projectTile(p, i, live, t) });
+    out.push({ key: `project-${slug(p.name)}`, slot: "half", group: "projects", href: p.url || `https://github.com/${p.repo}`, alt: `${p.name}: ${p.description}`, draw: (t) => projectTile(p, i, live, t) });
   });
 
   const repos = (stats.recentRepos || []).slice(0, 6);
