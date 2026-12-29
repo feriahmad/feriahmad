@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 18
+      "count": 27
     }
   ],
   "oss": {
@@ -35,35 +35,30 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "about-me",
-    "url": "https://github.com/feriahmad/about-me",
-    "description": null,
-    "pushedAt": "2025-10-01"
+    "name": "jet-games",
+    "url": "https://github.com/feriahmad/jet-games",
+    "description": "3D Fighter Jet canyon combat demo and playable game built with Three.js & Web Audio API (standalone HTML)",
+    "pushedAt": "2026-12-29"
   },
   "createdAt": "2021-11-03T02:05:52Z",
   "followers": 2,
   "following": 4,
   "allTime": {
-    "contributions": 184,
-    "commits": 152,
+    "contributions": 193,
+    "commits": 160,
     "prs": 16,
     "issues": 0,
     "reviews": 9,
     "restricted": 0
   },
   "recent": {
-    "contributions": 18,
-    "commits": 17,
+    "contributions": 27,
+    "commits": 25,
     "prs": 0,
     "issues": 0,
     "reviews": 1,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-28",
-        "contributionCount": 0,
-        "weekday": 0
-      },
       {
         "date": "2025-12-29",
         "contributionCount": 0,
@@ -1886,8 +1881,13 @@
       },
       {
         "date": "2026-12-28",
-        "contributionCount": 0,
+        "contributionCount": 4,
         "weekday": 1
+      },
+      {
+        "date": "2026-12-29",
+        "contributionCount": 5,
+        "weekday": 2
       }
     ],
     "languageWeights": [
@@ -1896,6 +1896,23 @@
         "edges": [
           {
             "size": 113112,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 1867017,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 4160,
             "node": {
               "name": "JavaScript"
             }
@@ -1934,12 +1951,29 @@
     ]
   },
   "repos": {
-    "total": 13,
-    "public": 13,
+    "total": 14,
+    "public": 14,
     "private": 0,
     "stars": 0,
     "forks": 0,
     "publicLanguages": [
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1867017,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 4160,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
       {
         "weight": 1,
         "edges": [
@@ -2115,6 +2149,14 @@
     ]
   },
   "recentRepos": [
+    {
+      "name": "jet-games",
+      "url": "https://github.com/feriahmad/jet-games",
+      "description": "3D Fighter Jet canyon combat demo and playable game built with Three.js & Web Audio API (standalone HTML)",
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2026-12-29"
+    },
     {
       "name": "about-me",
       "url": "https://github.com/feriahmad/about-me",
