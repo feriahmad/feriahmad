@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 27
+      "count": 36
     }
   ],
   "oss": {
@@ -44,26 +44,21 @@
   "followers": 2,
   "following": 4,
   "allTime": {
-    "contributions": 193,
-    "commits": 160,
+    "contributions": 202,
+    "commits": 169,
     "prs": 16,
     "issues": 0,
     "reviews": 9,
     "restricted": 0
   },
   "recent": {
-    "contributions": 27,
-    "commits": 25,
+    "contributions": 36,
+    "commits": 34,
     "prs": 0,
     "issues": 0,
     "reviews": 1,
     "restricted": 0,
     "days": [
-      {
-        "date": "2025-12-29",
-        "contributionCount": 0,
-        "weekday": 1
-      },
       {
         "date": "2025-12-30",
         "contributionCount": 0,
@@ -1886,16 +1881,27 @@
       },
       {
         "date": "2026-12-29",
-        "contributionCount": 5,
+        "contributionCount": 14,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "contributionCount": 0,
+        "weekday": 3
       }
     ],
     "languageWeights": [
       {
-        "weight": 11,
+        "weight": 17,
         "edges": [
           {
-            "size": 113112,
+            "size": 2084101,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 6888,
             "node": {
               "name": "JavaScript"
             }
@@ -1903,16 +1909,10 @@
         ]
       },
       {
-        "weight": 8,
+        "weight": 11,
         "edges": [
           {
-            "size": 1867017,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 4160,
+            "size": 113112,
             "node": {
               "name": "JavaScript"
             }
@@ -1961,13 +1961,13 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1867017,
+            "size": 2084101,
             "node": {
               "name": "HTML"
             }
           },
           {
-            "size": 4160,
+            "size": 6888,
             "node": {
               "name": "JavaScript"
             }
